@@ -89,9 +89,6 @@ class Main extends React.Component {
             <img src={pic02} alt="Canang sari-Balinese offerings Ubud Bali" />
           </span>
 
-          <p>
-            <a href="https://guide.caughtmyeye.cc">style guide</a>
-          </p>
           {close}
         </article>
 
